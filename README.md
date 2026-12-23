@@ -2,9 +2,26 @@
 
 **Aim:** Improve teaching quality through structured, anonymous-by-design faculty feedback and actionable analytics.
 
-**Developer:** Akshay Gupta
+**Developer:** Akshay Gupta · **Live Demo:** [https://facultypulse-akshay.onrender.com/](https://facultypulse-akshay.onrender.com/)
 
-A React dashboard with course selection, six rating dimensions, feedback submission, faculty rankings and charts. This edition preserves the original interface and calculation logic and adds an Express REST API and MongoDB persistence.
+A React dashboard with course selection, six rating dimensions, feedback submission, faculty rankings and charts. This edition preserves the original interface and calculation logic and adds an Express REST API and MongoDB persistence (plus `VITE_STORAGE_MODE=local` browser-storage mode).
+
+## Step-by-Step Walkthrough & Live Outputs
+
+### Step 1 — Landing Overview & Institutional Metrics
+Entry overview introducing confidential anonymous faculty evaluations alongside live institutional summary cards (`143` Anonymous Submissions, `4.09 / 5` Institutional Rating, `12` Faculty Mentors, `18` Active Courses).
+
+![FacultyPulse Landing Overview](docs/screenshots/01-landing.png)
+
+### Step 2 — Faculty Performance Analytics Dashboard
+Aggregate KPI cards, Top Performing Faculty rankings, and Faculty Requiring Improvement insights for academic review.
+
+![FacultyPulse Analytics Dashboard](docs/screenshots/02-dashboard.png)
+
+### Step 3 — Anonymous 4-Step Feedback Evaluation Form
+Structured anonymous evaluation workflow (`Course Details` -> `Ratings` -> `Comments` -> `Review`) with department, semester, class/section, faculty, and course selection.
+
+![FacultyPulse Feedback Submission](docs/screenshots/03-feedback.png)
 
 ## Tech stack
 React · Vite · Tailwind CSS · Recharts · Node.js · Express.js · MongoDB · REST API
